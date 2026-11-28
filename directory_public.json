@@ -5985,7 +5985,7 @@
       }
     },
     "India": {
-      "count": 3694,
+      "count": 3699,
       "cities": {
         "Bengaluru": [
           {
@@ -11006,11 +11006,6 @@
             "lon": 80.1424509
           },
           {
-            "name": "Amalya Eye Hospital",
-            "lat": 13.0877615,
-            "lon": 80.2423476
-          },
-          {
             "name": "Amma Hospital",
             "lat": 13.0626045,
             "lon": 80.2305209
@@ -11681,6 +11676,11 @@
             "lon": 80.1315486
           },
           {
+            "name": "Deepam Eye Hospital",
+            "lat": 13.0877615,
+            "lon": 80.2423476
+          },
+          {
             "name": "Deepam Hospital",
             "lat": 12.9294095,
             "lon": 80.1174378
@@ -11922,8 +11922,8 @@
           },
           {
             "name": "Dr. Sathish Kumar Institute Of Child Health and Hospital for Children",
-            "lat": 12.937277,
-            "lon": 80.1390208
+            "lat": 12.9372891,
+            "lon": 80.1390198
           },
           {
             "name": "Dr. Seshiah Diabetes Research Institute and Dr. Balaji Diabetes Care Centre",
@@ -11971,9 +11971,9 @@
             "lon": 80.259169
           },
           {
-            "name": "Dr.Agarwals Eye Hospital",
-            "lat": 12.9832681,
-            "lon": 80.2176077
+            "name": "Dr.Agarwals Eye Hospital - Velacherry",
+            "lat": 12.9832366,
+            "lon": 80.217509
           },
           {
             "name": "Dr.Bala Subramanian",
@@ -12087,8 +12087,8 @@
           },
           {
             "name": "Frontier Lifeline Hospital",
-            "lat": 13.0875919,
-            "lon": 80.1856974
+            "lat": 13.0875243,
+            "lon": 80.1857322
           },
           {
             "name": "Frontline Eye Hospital",
@@ -12171,6 +12171,11 @@
             "lon": 80.2343492
           },
           {
+            "name": "Goverment dental hospital & collage",
+            "lat": 13.0829605,
+            "lon": 80.281264
+          },
+          {
             "name": "Government Hospital",
             "lat": 13.068807,
             "lon": 80.2672078
@@ -12216,7 +12221,7 @@
             "lon": 80.2866925
           },
           {
-            "name": "Government RSRM Lying-In Hospital",
+            "name": "Government Rsrm Lying Hospital",
             "lat": 13.1090673,
             "lon": 80.288719
           },
@@ -12491,11 +12496,6 @@
             "lon": 80.1644897
           },
           {
-            "name": "JKCN Complex (Sankara Nethralaya)",
-            "lat": 13.0642564,
-            "lon": 80.2497746
-          },
-          {
             "name": "JV Hospital",
             "lat": 13.0505634,
             "lon": 80.2297492
@@ -12506,7 +12506,7 @@
             "lon": 80.2623196
           },
           {
-            "name": "Jananam Fertility Centre",
+            "name": "Jananam fertility centre",
             "lat": 12.9569147,
             "lon": 80.2513405
           },
@@ -12587,8 +12587,13 @@
           },
           {
             "name": "K.H.M. Hospital",
-            "lat": 13.0844992,
-            "lon": 80.2130591
+            "lat": 13.129327,
+            "lon": 80.2152624
+          },
+          {
+            "name": "K.H.M.Hospital",
+            "lat": 13.0844424,
+            "lon": 80.2130723
           },
           {
             "name": "K.J. Hospital",
@@ -12669,11 +12674,6 @@
             "name": "Kanamapet Government Hospital",
             "lat": 13.0298989,
             "lon": 80.2261208
-          },
-          {
-            "name": "Kanchi Kamakoti Childs Trust Hospital",
-            "lat": 13.0573425,
-            "lon": 80.2458975
           },
           {
             "name": "Kannimaram Hospital",
@@ -13159,6 +13159,11 @@
             "name": "Nandhini Hospital",
             "lat": 12.9784706,
             "lon": 80.2247932
+          },
+          {
+            "name": "Nanthini Hospital",
+            "lat": 12.9326457,
+            "lon": 80.2320063
           },
           {
             "name": "Narayanaa Hospital",
@@ -13866,6 +13871,11 @@
             "lon": 80.204702
           },
           {
+            "name": "Shankara Netralaya Eye Hospital",
+            "lat": 13.0642564,
+            "lon": 80.2497746
+          },
+          {
             "name": "Shanthi General Hospital",
             "lat": 12.9233066,
             "lon": 80.153003
@@ -14141,7 +14151,7 @@
             "lon": 80.1810857
           },
           {
-            "name": "Srushti Hospital, Ramapuram",
+            "name": "Srushti Hospital, Kanchipuram",
             "lat": 13.0353484,
             "lon": 80.1822808
           },
@@ -14194,6 +14204,11 @@
             "name": "Subha Hospital",
             "lat": 13.1113868,
             "lon": 80.2923493
+          },
+          {
+            "name": "Subhiksha Hospital",
+            "lat": 12.9740991,
+            "lon": 80.1387607
           },
           {
             "name": "Sudar Hospital",
@@ -14301,11 +14316,6 @@
             "lon": 80.116819
           },
           {
-            "name": "Tamil Nadu Government Dental College & Hospital, Chennai",
-            "lat": 13.084889,
-            "lon": 80.2826483
-          },
-          {
             "name": "Tamil Nadu Government Multi Super Speciality Hospital",
             "lat": 13.0693752,
             "lon": 80.2741496
@@ -14344,6 +14354,11 @@
             "name": "The Best Hospital Private Ltd",
             "lat": 13.0535089,
             "lon": 80.2195494
+          },
+          {
+            "name": "The Child Trust Medical Research Foundation",
+            "lat": 13.0573425,
+            "lon": 80.2458975
           },
           {
             "name": "The Crescent Hospital",
@@ -14751,19 +14766,9 @@
             "lon": 80.2583254
           },
           {
-            "name": "சுபிக்ஷா மருத்துவமனை",
-            "lat": 12.9740991,
-            "lon": 80.1387607
-          },
-          {
             "name": "சைதாப்பேட்டை அரசு மருத்துவமனை",
             "lat": 13.0204577,
             "lon": 80.2240451
-          },
-          {
-            "name": "நந்தினி மருத்துவமனை",
-            "lat": 12.9327959,
-            "lon": 80.2315475
           },
           {
             "name": "புனித இஸ்பேல் மருத்துவமனை",
@@ -15053,6 +15058,11 @@
             "lon": 77.2833977
           },
           {
+            "name": "Apollo Hospitals",
+            "lat": 28.4695356,
+            "lon": 77.0928129
+          },
+          {
             "name": "Apollo Hospitals , Noida",
             "lat": 28.5794754,
             "lon": 77.3349001
@@ -15303,6 +15313,11 @@
             "lon": 77.245588
           },
           {
+            "name": "Bawana Dispensary",
+            "lat": 28.8012625,
+            "lon": 77.0374388
+          },
+          {
             "name": "Bawasher Hospital",
             "lat": 28.6742139,
             "lon": 77.1761804
@@ -15439,7 +15454,7 @@
           },
           {
             "name": "Central Armed Police Forces Institute of Medical Sciences",
-            "lat": 28.473978,
+            "lat": 28.4746541,
             "lon": 77.2158554
           },
           {
@@ -15943,6 +15958,11 @@
             "lon": 77.0521678
           },
           {
+            "name": "Dr. Sudha`s Ayurveda Kendra",
+            "lat": 28.5610013,
+            "lon": 77.1888793
+          },
+          {
             "name": "Dr. Sunder Lal Memorial Hospital",
             "lat": 28.5063405,
             "lon": 77.231747
@@ -15989,8 +16009,8 @@
           },
           {
             "name": "ESI Hospital, Rohini",
-            "lat": 28.7279282,
-            "lon": 77.1257748
+            "lat": 28.7276391,
+            "lon": 77.1264696
           },
           {
             "name": "ESI TB Hospital",
@@ -16329,8 +16349,8 @@
           },
           {
             "name": "Hans Charitable Hospital",
-            "lat": 28.7003162,
-            "lon": 77.2083336
+            "lat": 28.7002703,
+            "lon": 77.2083671
           },
           {
             "name": "Hardik Hospital",
@@ -17931,6 +17951,11 @@
             "name": "S.S. Medicare Centre",
             "lat": 28.6661429,
             "lon": 77.3310229
+          },
+          {
+            "name": "SCI Hospital",
+            "lat": 28.4617815,
+            "lon": 77.0948006
           },
           {
             "name": "SCI IVF Hospital",
@@ -25054,8 +25079,8 @@
           },
           {
             "name": "Centro Medico Nacional Siglo XXI",
-            "lat": 19.4091808,
-            "lon": -99.1529042
+            "lat": 19.4091815,
+            "lon": -99.1528235
           },
           {
             "name": "Centro Médico ABC",
@@ -25309,13 +25334,13 @@
           },
           {
             "name": "Hospital CAMI",
-            "lat": 19.4239068,
-            "lon": -99.1050215
+            "lat": 19.4240166,
+            "lon": -99.1051123
           },
           {
             "name": "Hospital Cardiologia",
-            "lat": 19.4087707,
-            "lon": -99.1521075
+            "lat": 19.4087696,
+            "lon": -99.1520993
           },
           {
             "name": "Hospital Carso 3",
@@ -25324,8 +25349,8 @@
           },
           {
             "name": "Hospital Central Militar",
-            "lat": 19.4373188,
-            "lon": -99.2161734
+            "lat": 19.4373297,
+            "lon": -99.216189
           },
           {
             "name": "Hospital Central Norte Pemex",
@@ -25574,8 +25599,8 @@
           },
           {
             "name": "Hospital Pediatria",
-            "lat": 19.4079564,
-            "lon": -99.152088
+            "lat": 19.4076298,
+            "lon": -99.1521016
           },
           {
             "name": "Hospital Pediatrico Azcapotzalco",
@@ -25714,13 +25739,13 @@
           },
           {
             "name": "Hospital Star Médica Tlalnepantla",
-            "lat": 19.5372169,
-            "lon": -99.20505
+            "lat": 19.5371979,
+            "lon": -99.2049885
           },
           {
             "name": "Hospital Tehuantepec",
-            "lat": 19.4051065,
-            "lon": -99.1624768
+            "lat": 19.4050112,
+            "lon": -99.1625655
           },
           {
             "name": "Hospital Trinidad",
@@ -25739,8 +25764,8 @@
           },
           {
             "name": "Hospital de Especialidades Isfam",
-            "lat": 19.4316974,
-            "lon": -99.2247512
+            "lat": 19.4316953,
+            "lon": -99.2247544
           },
           {
             "name": "Hospital de Gineco Pediatría 3A",
@@ -29767,7 +29792,7 @@
       }
     },
     "Turkey": {
-      "count": 343,
+      "count": 344,
       "cities": {
         "Antalya": [
           {
@@ -29949,8 +29974,8 @@
           },
           {
             "name": "Acıbadem Ataşehir Hastanesi",
-            "lat": 40.9945826,
-            "lon": 29.1270666
+            "lat": 40.9942682,
+            "lon": 29.1269208
           },
           {
             "name": "Acıbadem Dr. Şinasi Can (Kadıköy) Hastanesi",
@@ -29979,12 +30004,12 @@
           },
           {
             "name": "Acıbadem Kozyatağı Hastanesi",
-            "lat": 40.9766911,
+            "lat": 40.9766927,
             "lon": 29.0931138
           },
           {
             "name": "Acıbadem Maslak Hastanesi",
-            "lat": 41.1273992,
+            "lat": 41.1274286,
             "lon": 29.0251976
           },
           {
@@ -30054,8 +30079,8 @@
           },
           {
             "name": "Ataköy Hastanesi",
-            "lat": 40.9925302,
-            "lon": 28.8406431
+            "lat": 40.9925405,
+            "lon": 28.8406425
           },
           {
             "name": "Ataşehir Ağız ve Diş Sağlığı Hastanesi",
@@ -30074,7 +30099,7 @@
           },
           {
             "name": "Avcılar Murat Kölük Devlet Hastanesi",
-            "lat": 40.9847531,
+            "lat": 40.9847659,
             "lon": 28.7312802
           },
           {
@@ -30086,6 +30111,11 @@
             "name": "Avrupa Özel Şafak Hastanesi",
             "lat": 41.0596967,
             "lon": 28.9123842
+          },
+          {
+            "name": "BHT Clinic İstanbul Tema Hastanesi",
+            "lat": 41.0600854,
+            "lon": 28.7739432
           },
           {
             "name": "Bahat Özel Hastanesi",
@@ -30203,9 +30233,14 @@
             "lon": 28.9158289
           },
           {
-            "name": "Beykoz Devlet Hastanesi Tepeüstü Ek Binası",
-            "lat": 41.1106214,
-            "lon": 29.0862207
+            "name": "Beykoz Devlet Hastanesi",
+            "lat": 41.1176139,
+            "lon": 29.0982065
+          },
+          {
+            "name": "Beykoz Devlet Hastanesi Tepeüstü Ek Hizmet Birimi",
+            "lat": 41.1106101,
+            "lon": 29.0862362
           },
           {
             "name": "Beykoz Devlet Hastanesi Toplum Ruh Sağlığı Merkezi",
@@ -30264,8 +30299,13 @@
           },
           {
             "name": "Cerrahpaşa Tıp Fakültesi",
-            "lat": 41.0040181,
+            "lat": 41.0040192,
             "lon": 28.9415822
+          },
+          {
+            "name": "Daviva",
+            "lat": 40.9947818,
+            "lon": 28.709593
           },
           {
             "name": "Dayıoğlu Tıp Merkezi",
@@ -30355,7 +30395,7 @@
           {
             "name": "Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi",
             "lat": 40.9750143,
-            "lon": 29.0887569
+            "lon": 29.0887494
           },
           {
             "name": "Ersoy Hastanesi",
@@ -30379,8 +30419,8 @@
           },
           {
             "name": "Esthetica",
-            "lat": 40.985173,
-            "lon": 29.1100045
+            "lat": 40.9851741,
+            "lon": 29.1100033
           },
           {
             "name": "Ethica Hastanesi",
@@ -30389,13 +30429,13 @@
           },
           {
             "name": "Eyüp Kemerburgaz Aile Sağlığı Merkezi",
-            "lat": 41.159064,
-            "lon": 28.91162
+            "lat": 41.1590617,
+            "lon": 28.9115526
           },
           {
             "name": "Eyüpsultan Devlet Hastanesi",
-            "lat": 41.0563473,
-            "lon": 28.9118182
+            "lat": 41.0574382,
+            "lon": 28.9407454
           },
           {
             "name": "FSM Tıp Merkezi",
@@ -30431,6 +30471,11 @@
             "name": "GAZİOSMANPAŞA 24 NOLU ASM",
             "lat": 41.0606279,
             "lon": 28.9077623
+          },
+          {
+            "name": "Gaziosmanpaşa Eğitim ve Araştırma Hastanesi Aliya İzzetbegoviç Semt Polikliniği",
+            "lat": 41.0563473,
+            "lon": 28.9118182
           },
           {
             "name": "Gaziosmanpaşa Fizik Tedavi Rehabilitasyon Eğitim ve Araştırma Hastanesi",
@@ -30558,7 +30603,7 @@
             "lon": 29.1239632
           },
           {
-            "name": "Kasım Paşa Asker Hastanesi",
+            "name": "Kasım Paşa Eski Deniz Hastanesi",
             "lat": 41.0327835,
             "lon": 28.964016
           },
@@ -30829,8 +30874,8 @@
           },
           {
             "name": "Psikiyatri Acil",
-            "lat": 40.9875805,
-            "lon": 28.8623764
+            "lat": 40.9875816,
+            "lon": 28.86234
           },
           {
             "name": "S.B.Ü. Haydarpaşa Numune Hastanesi Validebağ Semt Polikliniği",
@@ -30864,13 +30909,13 @@
           },
           {
             "name": "Sancaktepe Şehit Prof.Dr. İlhan Varank Eğitim Ve Araştırma Hastanesi",
-            "lat": 41.0053544,
+            "lat": 41.0053549,
             "lon": 29.1962203
           },
           {
             "name": "Sante Plus Hastanesi",
-            "lat": 40.9984177,
-            "lon": 28.8943472
+            "lat": 40.9984202,
+            "lon": 28.8943061
           },
           {
             "name": "Sarıyer Hamidiye Etfal Eğitim ve Araştırma Hastanesi",
@@ -30879,8 +30924,8 @@
           },
           {
             "name": "Sarıyer İsmail Akgün Devlet Hastanesi",
-            "lat": 41.1694193,
-            "lon": 29.0567119
+            "lat": 41.1694361,
+            "lon": 29.0566989
           },
           {
             "name": "Saygı Hastanesi",
@@ -31014,8 +31059,8 @@
           },
           {
             "name": "Yedikule Göğüş Hastalıkları Hastanesi",
-            "lat": 41.0021036,
-            "lon": 28.9152374
+            "lat": 41.0017833,
+            "lon": 28.9164448
           },
           {
             "name": "Yedikule Surp PIRGIÇ ERMENI Hastanesi",
@@ -31131,11 +31176,6 @@
             "name": "Özel Avcılar Anadolu Hastanesi",
             "lat": 41.0054462,
             "lon": 28.7061163
-          },
-          {
-            "name": "Özel Avcılar Hospital",
-            "lat": 40.9947818,
-            "lon": 28.709593
           },
           {
             "name": "Özel Avrasya Hastanesi",
@@ -31264,8 +31304,8 @@
           },
           {
             "name": "Özel Safa Hastanesi",
-            "lat": 41.022723,
-            "lon": 28.8572036
+            "lat": 41.022721,
+            "lon": 28.8571751
           },
           {
             "name": "Özel Sondurak Ümran Tıp Merkezi",
@@ -31353,11 +31393,6 @@
             "lon": 28.8666912
           },
           {
-            "name": "İstanbul Beykoz (Paşabahçe) Devlet Hastanesi",
-            "lat": 41.1176714,
-            "lon": 29.0981565
-          },
-          {
             "name": "İstanbul Bezmialem Vakıf Üniversitesi Valide Sultan Gureba Hastanesi",
             "lat": 41.0185641,
             "lon": 28.9359844
@@ -31375,7 +31410,7 @@
           {
             "name": "İstanbul Eğitim ve Araştırma Hastanesi",
             "lat": 41.0032476,
-            "lon": 28.9380405
+            "lon": 28.9380519
           },
           {
             "name": "İstanbul Eğitim ve Araştırma Hastanesi Osmaniye Semt Poliklinği",
@@ -31413,11 +31448,6 @@
             "lon": 29.2659788
           },
           {
-            "name": "İstanbul Tema Hastanesi",
-            "lat": 41.0600854,
-            "lon": 28.7739432
-          },
-          {
             "name": "İstanbul Tüpbebek",
             "lat": 41.0554676,
             "lon": 28.9983966
@@ -31444,8 +31474,8 @@
           },
           {
             "name": "İstanbulum Tıp Merkezi",
-            "lat": 41.1034186,
-            "lon": 28.8616773
+            "lat": 41.1033788,
+            "lon": 28.8617105
           },
           {
             "name": "İstinye Devlet Hastanesi",
