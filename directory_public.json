@@ -24583,7 +24583,7 @@
           },
           {
             "name": "Hospital Kuala Lumpur",
-            "lat": 3.1707992,
+            "lat": 3.170834,
             "lon": 101.7023382
           },
           {
@@ -24608,8 +24608,8 @@
           },
           {
             "name": "Hospital Pakar KPJ Damansara",
-            "lat": 3.1373498,
-            "lon": 101.6278734
+            "lat": 3.1373411,
+            "lon": 101.6278854
           },
           {
             "name": "Hospital Pakar KPJ Damansara 2",
@@ -24693,8 +24693,8 @@
           },
           {
             "name": "KPJ Tawakkal KL Specialist Hospital",
-            "lat": 3.1772724,
-            "lon": 101.6986501
+            "lat": 3.1773236,
+            "lon": 101.6986585
           },
           {
             "name": "Kiara Medical Centre",
@@ -24783,7 +24783,7 @@
           },
           {
             "name": "Pusat Perubatan Universiti Malaya",
-            "lat": 3.1124965,
+            "lat": 3.1125008,
             "lon": 101.6545759
           },
           {
@@ -25074,8 +25074,8 @@
           },
           {
             "name": "Centro Medico Nacional Siglo XXI",
-            "lat": 19.4091815,
-            "lon": -99.1528235
+            "lat": 19.4091808,
+            "lon": -99.1529042
           },
           {
             "name": "Centro Médico ABC",
@@ -25329,13 +25329,13 @@
           },
           {
             "name": "Hospital CAMI",
-            "lat": 19.4240166,
-            "lon": -99.1051123
+            "lat": 19.4239068,
+            "lon": -99.1050215
           },
           {
             "name": "Hospital Cardiologia",
-            "lat": 19.4087696,
-            "lon": -99.1520993
+            "lat": 19.4087707,
+            "lon": -99.1521075
           },
           {
             "name": "Hospital Carso 3",
@@ -25344,8 +25344,8 @@
           },
           {
             "name": "Hospital Central Militar",
-            "lat": 19.4373297,
-            "lon": -99.216189
+            "lat": 19.4373188,
+            "lon": -99.2161734
           },
           {
             "name": "Hospital Central Norte Pemex",
@@ -25594,8 +25594,8 @@
           },
           {
             "name": "Hospital Pediatria",
-            "lat": 19.4076298,
-            "lon": -99.1521016
+            "lat": 19.4079564,
+            "lon": -99.152088
           },
           {
             "name": "Hospital Pediatrico Azcapotzalco",
@@ -25734,13 +25734,13 @@
           },
           {
             "name": "Hospital Star Médica Tlalnepantla",
-            "lat": 19.5371979,
-            "lon": -99.2049885
+            "lat": 19.5372169,
+            "lon": -99.20505
           },
           {
             "name": "Hospital Tehuantepec",
-            "lat": 19.4050112,
-            "lon": -99.1625655
+            "lat": 19.4051065,
+            "lon": -99.1624768
           },
           {
             "name": "Hospital Trinidad",
@@ -25759,8 +25759,8 @@
           },
           {
             "name": "Hospital de Especialidades Isfam",
-            "lat": 19.4316953,
-            "lon": -99.2247544
+            "lat": 19.4316974,
+            "lon": -99.2247512
           },
           {
             "name": "Hospital de Gineco Pediatría 3A",
@@ -29367,6 +29367,11 @@
         ],
         "Chiang Mai": [
           {
+            "name": "Bangkok Hospital",
+            "lat": 18.7887297,
+            "lon": 99.0265356
+          },
+          {
             "name": "Bangkok Hospital Chiang Mai",
             "lat": 18.7884908,
             "lon": 99.0262035
@@ -29403,8 +29408,8 @@
           },
           {
             "name": "Lanna Hospital - New Building",
-            "lat": 18.8153754,
-            "lon": 98.9940726
+            "lat": 18.8153686,
+            "lon": 98.9940893
           },
           {
             "name": "Lanna Hospital Extension",
@@ -29497,14 +29502,14 @@
             "lon": 98.8850241
           },
           {
-            "name": "โรงพยาบาล เชียงใหม่เมดิคอลเซ็นเตอร์",
-            "lat": 18.780361,
-            "lon": 98.9884613
+            "name": "โรงพยาบาล เชียงใหม่",
+            "lat": 18.8107321,
+            "lon": 98.9813716
           },
           {
-            "name": "โรงพยาบาลกรุงเทพ",
-            "lat": 18.7887297,
-            "lon": 99.0265356
+            "name": "โรงพยาบาล เชียงใหม่เมดิคอลเซ็นเตอร์",
+            "lat": 18.7803819,
+            "lon": 98.988465
           },
           {
             "name": "โรงพยาบาลกองบิน 41",
@@ -29620,11 +29625,6 @@
             "name": "โรงพยาบาลหางดง",
             "lat": 18.6830741,
             "lon": 98.9183624
-          },
-          {
-            "name": "โรงพยาบาลเชียงใหม่",
-            "lat": 18.8108548,
-            "lon": 98.9813533
           },
           {
             "name": "โรงพยาบาลเชียงใหม่ราม",
