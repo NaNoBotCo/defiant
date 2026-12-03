@@ -6041,8 +6041,8 @@
           },
           {
             "name": "Abhaya Hospital",
-            "lat": 12.9462798,
-            "lon": 77.5947839
+            "lat": 12.9462857,
+            "lon": 77.5947772
           },
           {
             "name": "Abhilash Hospital And Sara Rehabilitation Centre",
@@ -6136,8 +6136,8 @@
           },
           {
             "name": "Amma's ENT Clinic",
-            "lat": 13.0281613,
-            "lon": 77.5793947
+            "lat": 13.0281609,
+            "lon": 77.5793941
           },
           {
             "name": "Ammashrees Hospital",
@@ -6256,8 +6256,8 @@
           },
           {
             "name": "Apollo Speciality Hospital",
-            "lat": 12.9362818,
-            "lon": 77.5843424
+            "lat": 12.9363683,
+            "lon": 77.5843165
           },
           {
             "name": "Apollo Specialty Hospital",
@@ -6441,8 +6441,8 @@
           },
           {
             "name": "BBMP Maternity Hospital",
-            "lat": 12.9491979,
-            "lon": 77.596808
+            "lat": 12.9491888,
+            "lon": 77.5968148
           },
           {
             "name": "BBMP Primary Health Center",
@@ -7096,8 +7096,8 @@
           },
           {
             "name": "Dr. Agarwal's Eye Hospital",
-            "lat": 12.9103586,
-            "lon": 77.600474
+            "lat": 12.9103373,
+            "lon": 77.6004789
           },
           {
             "name": "Dr. Agrawal's Eye Hospital",
@@ -7246,8 +7246,8 @@
           },
           {
             "name": "Employees' State Insurance Corporation Model Hospital",
-            "lat": 12.9909528,
-            "lon": 77.5534579
+            "lat": 12.9909672,
+            "lon": 77.5535011
           },
           {
             "name": "Endocrine Speciality Centre",
@@ -7363,6 +7363,11 @@
             "name": "GM Hospital",
             "lat": 12.9929463,
             "lon": 77.5386927
+          },
+          {
+            "name": "GM Hospital, Nagarabhavi",
+            "lat": 12.9613237,
+            "lon": 77.511726
           },
           {
             "name": "Ganesh Nursing Home, Bengaluru Urban",
@@ -7486,7 +7491,7 @@
           },
           {
             "name": "Government Veterinary Hospital",
-            "lat": 12.9641529,
+            "lat": 12.964165,
             "lon": 77.5676947
           },
           {
@@ -7861,8 +7866,8 @@
           },
           {
             "name": "Jindal Naturecure Institute hospital",
-            "lat": 13.0507482,
-            "lon": 77.4832827
+            "lat": 13.0489534,
+            "lon": 77.4830031
           },
           {
             "name": "Jnana Sanjeevini",
@@ -8176,8 +8181,8 @@
           },
           {
             "name": "Lions Seva Hospital",
-            "lat": 12.9555043,
-            "lon": 77.7053083
+            "lat": 12.9555017,
+            "lon": 77.7053198
           },
           {
             "name": "Little Flower Hospital",
@@ -8371,8 +8376,8 @@
           },
           {
             "name": "Manipal Hospitals",
-            "lat": 12.9583496,
-            "lon": 77.7454332
+            "lat": 12.9583372,
+            "lon": 77.7454453
           },
           {
             "name": "Manipal Hospitals Whitefield",
@@ -8686,8 +8691,8 @@
           },
           {
             "name": "Narayana Multispeciality Hospital",
-            "lat": 12.9082086,
-            "lon": 77.6435134
+            "lat": 12.9081745,
+            "lon": 77.643511
           },
           {
             "name": "Narayana Nethralaya",
@@ -8706,7 +8711,7 @@
           },
           {
             "name": "National Institute of Mental Health and NeuroSciences",
-            "lat": 12.937639,
+            "lat": 12.9376156,
             "lon": 77.5971954
           },
           {
@@ -8746,8 +8751,8 @@
           },
           {
             "name": "Nethra Eye Hospital",
-            "lat": 13.0271503,
-            "lon": 77.5768623
+            "lat": 13.0272374,
+            "lon": 77.5768301
           },
           {
             "name": "Nethradhama",
@@ -8881,8 +8886,8 @@
           },
           {
             "name": "PESU HOSPITAL",
-            "lat": 12.8628027,
-            "lon": 77.6663559
+            "lat": 12.8627925,
+            "lon": 77.6662881
           },
           {
             "name": "PMC Hospital",
@@ -8903,11 +8908,6 @@
             "name": "Padmavathi Hospital, Bengaluru Urban",
             "lat": 12.9817311,
             "lon": 77.5333714
-          },
-          {
-            "name": "Panacea Hospital, Nagarabhavi",
-            "lat": 12.9613237,
-            "lon": 77.511726
           },
           {
             "name": "Panchamukhi Specialityu Hospital",
@@ -9481,8 +9481,8 @@
           },
           {
             "name": "Sagar Hospitals",
-            "lat": 12.9279005,
-            "lon": 77.5998446
+            "lat": 12.9278986,
+            "lon": 77.599855
           },
           {
             "name": "Sahasra Hospital",
@@ -10007,7 +10007,7 @@
           {
             "name": "Sri Jayadeva Institute Of Cardiology",
             "lat": 12.918526,
-            "lon": 77.599254
+            "lon": 77.599265
           },
           {
             "name": "Sri Kalabyraveshwara Swamy Ayurvedic Medical College hospital",
@@ -10107,7 +10107,7 @@
           {
             "name": "Sri Sathya Sai Institute of Higher Medical Sciences",
             "lat": 12.9808814,
-            "lon": 77.7303132
+            "lon": 77.7303048
           },
           {
             "name": "Sri Shankara Cancer Hospital And Research Centre (A Service Unit Of Sscf)",
@@ -10227,7 +10227,7 @@
           {
             "name": "St. Philomena's Hospital",
             "lat": 12.9649568,
-            "lon": 77.6111375
+            "lon": 77.6111852
           },
           {
             "name": "St. Theresa's Hospital",
@@ -29378,11 +29378,6 @@
         ],
         "Chiang Mai": [
           {
-            "name": "Bangkok Hospital",
-            "lat": 18.7887297,
-            "lon": 99.0265356
-          },
-          {
             "name": "Bangkok Hospital Chiang Mai",
             "lat": 18.7884908,
             "lon": 99.0262035
@@ -29419,8 +29414,8 @@
           },
           {
             "name": "Lanna Hospital - New Building",
-            "lat": 18.8153686,
-            "lon": 98.9940893
+            "lat": 18.8153754,
+            "lon": 98.9940726
           },
           {
             "name": "Lanna Hospital Extension",
@@ -29513,14 +29508,14 @@
             "lon": 98.8850241
           },
           {
-            "name": "โรงพยาบาล เชียงใหม่",
-            "lat": 18.8107321,
-            "lon": 98.9813716
-          },
-          {
             "name": "โรงพยาบาล เชียงใหม่เมดิคอลเซ็นเตอร์",
             "lat": 18.780361,
             "lon": 98.9884613
+          },
+          {
+            "name": "โรงพยาบาลกรุงเทพ",
+            "lat": 18.7887297,
+            "lon": 99.0265356
           },
           {
             "name": "โรงพยาบาลกองบิน 41",
@@ -29636,6 +29631,11 @@
             "name": "โรงพยาบาลหางดง",
             "lat": 18.6830741,
             "lon": 98.9183624
+          },
+          {
+            "name": "โรงพยาบาลเชียงใหม่",
+            "lat": 18.8108548,
+            "lon": 98.9813533
           },
           {
             "name": "โรงพยาบาลเชียงใหม่ราม",
@@ -30010,8 +30010,8 @@
           },
           {
             "name": "Acıbadem Kozyatağı Hastanesi",
-            "lat": 40.9766927,
-            "lon": 29.0931138
+            "lat": 40.9766842,
+            "lon": 29.0930579
           },
           {
             "name": "Acıbadem Maslak Hastanesi",
@@ -30659,7 +30659,7 @@
             "lon": 29.0284965
           },
           {
-            "name": "Lokman Hekim Hastanesi",
+            "name": "Lokman Hekim İstanbul Hastanesi",
             "lat": 40.9252625,
             "lon": 29.2911887
           },
