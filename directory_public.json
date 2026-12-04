@@ -5991,7 +5991,7 @@
       }
     },
     "India": {
-      "count": 3698,
+      "count": 3699,
       "cities": {
         "Bengaluru": [
           {
@@ -7002,7 +7002,7 @@
           {
             "name": "Divisional Railway Hospital",
             "lat": 12.9798353,
-            "lon": 77.5651105
+            "lon": 77.5651219
           },
           {
             "name": "Divya Drishti Eye Hospital, Vijayanagar",
@@ -15879,6 +15879,11 @@
             "lon": 76.9109662
           },
           {
+            "name": "Dr Sunaina Arora",
+            "lat": 28.4582711,
+            "lon": 77.0848387
+          },
+          {
             "name": "Dr Suresh Garg - Eye & Laser Hospital",
             "lat": 28.671097,
             "lon": 77.110835
@@ -24589,7 +24594,7 @@
           },
           {
             "name": "Hospital Kuala Lumpur",
-            "lat": 3.170834,
+            "lat": 3.1707992,
             "lon": 101.7023382
           },
           {
@@ -24614,8 +24619,8 @@
           },
           {
             "name": "Hospital Pakar KPJ Damansara",
-            "lat": 3.1373411,
-            "lon": 101.6278854
+            "lat": 3.1373498,
+            "lon": 101.6278734
           },
           {
             "name": "Hospital Pakar KPJ Damansara 2",
@@ -24699,8 +24704,8 @@
           },
           {
             "name": "KPJ Tawakkal KL Specialist Hospital",
-            "lat": 3.1773236,
-            "lon": 101.6986585
+            "lat": 3.1772724,
+            "lon": 101.6986501
           },
           {
             "name": "Kiara Medical Centre",
@@ -24789,7 +24794,7 @@
           },
           {
             "name": "Pusat Perubatan Universiti Malaya",
-            "lat": 3.1125008,
+            "lat": 3.1124965,
             "lon": 101.6545759
           },
           {
