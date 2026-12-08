@@ -5397,8 +5397,8 @@
         "San José": [
           {
             "name": "Banco Nacional de Sangre",
-            "lat": 9.9194757,
-            "lon": -84.0535239
+            "lat": 9.9194725,
+            "lon": -84.0535134
           },
           {
             "name": "Blue Medical",
@@ -5991,7 +5991,7 @@
       }
     },
     "India": {
-      "count": 3699,
+      "count": 3698,
       "cities": {
         "Bengaluru": [
           {
@@ -15314,11 +15314,6 @@
             "lon": 77.245588
           },
           {
-            "name": "Bawana Dispensary",
-            "lat": 28.8012625,
-            "lon": 77.0374388
-          },
-          {
             "name": "Bawasher Hospital",
             "lat": 28.6742139,
             "lon": 77.1761804
@@ -15455,7 +15450,7 @@
           },
           {
             "name": "Central Armed Police Forces Institute of Medical Sciences",
-            "lat": 28.4746541,
+            "lat": 28.473978,
             "lon": 77.2158554
           },
           {
@@ -16015,8 +16010,8 @@
           },
           {
             "name": "ESI Hospital, Rohini",
-            "lat": 28.7276391,
-            "lon": 77.1264696
+            "lat": 28.7279282,
+            "lon": 77.1257748
           },
           {
             "name": "ESI TB Hospital",
@@ -16355,8 +16350,8 @@
           },
           {
             "name": "Hans Charitable Hospital",
-            "lat": 28.7002703,
-            "lon": 77.2083671
+            "lat": 28.7003162,
+            "lon": 77.2083336
           },
           {
             "name": "Hardik Hospital",
