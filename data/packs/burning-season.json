@@ -1,10 +1,10 @@
 {
  "slug": "burning-season",
  "keyword": "chiang mai burning season",
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "blocks": {
-  "air-strip": "> **Chiang Mai air right now:** PM2.5 **27.6 µg/m³** — Moderate (US AQI 71). Observed 2026-12-10 03:00. Modelled by CAMS via Open-Meteo — a city-scale model, not a street sensor; treat it as the weather report, not a diagnosis.",
-  "air-history": "| Date | PM2.5 (µg/m³) | Band |\n|---|---|---|\n| 2026-12-04 | 15.9 | Good |\n| 2026-12-05 | 23.5 | Good |\n| 2026-12-06 | 15.1 | Good |\n| 2026-12-07 | 14.5 | Very good |\n| 2026-12-08 | 17.5 | Good |\n| 2026-12-09 | 18.9 | Good |\n| 2026-12-10 | 21.8 | Good |\n\n*The last seven observed days, same model, generated 2026-12-10.*",
-  "fx-line": "*Currency on this page: ฿100 ≈ $2.95 / €2.72 / £2.27 — Bank of Thailand mid rate, 2026-12-08. [Live board](https://motdang.net/finance.html) runs on [[=Home|the household's]] own feed.*"
+  "air-strip": "> **Chiang Mai air right now:** PM2.5 **23.6 µg/m³** — Good (US AQI 65). Observed 2026-12-11 03:00. Modelled by CAMS via Open-Meteo — a city-scale model, not a street sensor; treat it as the weather report, not a diagnosis.",
+  "air-history": "| Date | PM2.5 (µg/m³) | Band |\n|---|---|---|\n| 2026-12-05 | 23.5 | Good |\n| 2026-12-06 | 15.1 | Good |\n| 2026-12-07 | 14.5 | Very good |\n| 2026-12-08 | 17.5 | Good |\n| 2026-12-09 | 17.2 | Good |\n| 2026-12-10 | 16.3 | Good |\n| 2026-12-11 | 21.2 | Good |\n\n*The last seven observed days, same model, generated 2026-12-11.*",
+  "fx-line": "*Currency on this page: ฿100 ≈ $2.95 / €2.72 / £2.27 — Bank of Thailand mid rate, 2026-12-09. [Live board](https://motdang.net/finance.html) runs on [[=Home|the household's]] own feed.*"
  }
 }

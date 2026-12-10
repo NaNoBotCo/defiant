@@ -5991,7 +5991,7 @@
       }
     },
     "India": {
-      "count": 3698,
+      "count": 3700,
       "cities": {
         "Bengaluru": [
           {
@@ -10453,6 +10453,11 @@
             "name": "Tenet diagnostics",
             "lat": 12.9573067,
             "lon": 77.7087044
+          },
+          {
+            "name": "The Boutique Hospital",
+            "lat": 12.9233931,
+            "lon": 77.5939844
           },
           {
             "name": "The Eye Surgical Centre",
@@ -15314,6 +15319,11 @@
             "lon": 77.245588
           },
           {
+            "name": "Bawana Dispensary",
+            "lat": 28.8012625,
+            "lon": 77.0374388
+          },
+          {
             "name": "Bawasher Hospital",
             "lat": 28.6742139,
             "lon": 77.1761804
@@ -15450,7 +15460,7 @@
           },
           {
             "name": "Central Armed Police Forces Institute of Medical Sciences",
-            "lat": 28.473978,
+            "lat": 28.4746541,
             "lon": 77.2158554
           },
           {
@@ -16010,8 +16020,8 @@
           },
           {
             "name": "ESI Hospital, Rohini",
-            "lat": 28.7279282,
-            "lon": 77.1257748
+            "lat": 28.7276391,
+            "lon": 77.1264696
           },
           {
             "name": "ESI TB Hospital",
@@ -16350,8 +16360,8 @@
           },
           {
             "name": "Hans Charitable Hospital",
-            "lat": 28.7003162,
-            "lon": 77.2083336
+            "lat": 28.7002703,
+            "lon": 77.2083671
           },
           {
             "name": "Hardik Hospital",
