@@ -92225,8 +92225,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4091815,
-          "longitude": -99.1528235
+          "latitude": 19.4091808,
+          "longitude": -99.1529042
         }
       }
     },
@@ -93194,8 +93194,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4240166,
-          "longitude": -99.1051123
+          "latitude": 19.4239068,
+          "longitude": -99.1050215
         }
       }
     },
@@ -93213,8 +93213,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4087696,
-          "longitude": -99.1520993
+          "latitude": 19.4087707,
+          "longitude": -99.1521075
         }
       }
     },
@@ -93251,8 +93251,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4373297,
-          "longitude": -99.216189
+          "latitude": 19.4373188,
+          "longitude": -99.2161734
         }
       }
     },
@@ -94201,8 +94201,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4076298,
-          "longitude": -99.1521016
+          "latitude": 19.4079564,
+          "longitude": -99.152088
         }
       }
     },
@@ -94733,8 +94733,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.5371979,
-          "longitude": -99.2049885
+          "latitude": 19.5372169,
+          "longitude": -99.20505
         }
       }
     },
@@ -94752,8 +94752,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4050112,
-          "longitude": -99.1625655
+          "latitude": 19.4051065,
+          "longitude": -99.1624768
         }
       }
     },
@@ -94828,8 +94828,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4316953,
-          "longitude": -99.2247544
+          "latitude": 19.4316974,
+          "longitude": -99.2247512
         }
       }
     },
@@ -98381,8 +98381,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.5068297,
-          "longitude": 127.0347555
+          "latitude": 37.5068244,
+          "longitude": 127.0347314
         }
       }
     },
@@ -99008,8 +99008,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.5881208,
-          "longitude": 126.9829803
+          "latitude": 37.5881254,
+          "longitude": 126.9830066
         }
       }
     },
@@ -99626,6 +99626,25 @@
       "position": 5244,
       "item": {
         "@type": "Hospital",
+        "name": "동신목동한방병원",
+        "category": "Hospital",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Seoul",
+          "addressCountry": "South Korea"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.5246124,
+          "longitude": 126.8767994
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5245,
+      "item": {
+        "@type": "Hospital",
         "name": "동신병원",
         "category": "Hospital",
         "address": {
@@ -99637,25 +99656,6 @@
           "@type": "GeoCoordinates",
           "latitude": 37.5814246,
           "longitude": 126.9365355
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 5245,
-      "item": {
-        "@type": "Hospital",
-        "name": "동신한방병원 목동",
-        "category": "Hospital",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Seoul",
-          "addressCountry": "South Korea"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 37.5245716,
-          "longitude": 126.8766444
         }
       }
     },
@@ -102818,7 +102818,7 @@
       "position": 5412,
       "item": {
         "@type": "Hospital",
-        "name": "청화병원",
+        "name": "청화여성병원",
         "category": "Hospital",
         "address": {
           "@type": "PostalAddress",
@@ -102827,8 +102827,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.5071575,
-          "longitude": 126.9403122
+          "latitude": 37.507169,
+          "longitude": 126.9403096
         }
       }
     },
@@ -103416,8 +103416,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.5758192,
-          "longitude": 126.9849944
+          "latitude": 37.5760692,
+          "longitude": 126.9852705
         }
       }
     },
