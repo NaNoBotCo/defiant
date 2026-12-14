@@ -14136,7 +14136,7 @@
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": 4.6056685,
-          "longitude": -74.0833605
+          "longitude": -74.0833591
         }
       }
     },
@@ -14914,8 +14914,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 4.5835619,
-          "longitude": -74.1319733
+          "latitude": 4.5835716,
+          "longitude": -74.1319651
         }
       }
     },
@@ -15656,7 +15656,7 @@
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": 4.6233213,
-          "longitude": -74.0826462
+          "longitude": -74.0826458
         }
       }
     },
@@ -15883,8 +15883,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 4.589292,
-          "longitude": -74.0739066
+          "latitude": 4.5893068,
+          "longitude": -74.0739448
         }
       }
     },
@@ -98381,8 +98381,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.5068244,
-          "longitude": 127.0347314
+          "latitude": 37.5068297,
+          "longitude": 127.0347555
         }
       }
     },
@@ -99008,8 +99008,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.5881254,
-          "longitude": 126.9830066
+          "latitude": 37.5881208,
+          "longitude": 126.9829803
         }
       }
     },
@@ -99626,25 +99626,6 @@
       "position": 5244,
       "item": {
         "@type": "Hospital",
-        "name": "동신목동한방병원",
-        "category": "Hospital",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Seoul",
-          "addressCountry": "South Korea"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 37.5246124,
-          "longitude": 126.8767994
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 5245,
-      "item": {
-        "@type": "Hospital",
         "name": "동신병원",
         "category": "Hospital",
         "address": {
@@ -99656,6 +99637,25 @@
           "@type": "GeoCoordinates",
           "latitude": 37.5814246,
           "longitude": 126.9365355
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5245,
+      "item": {
+        "@type": "Hospital",
+        "name": "동신한방병원 목동",
+        "category": "Hospital",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Seoul",
+          "addressCountry": "South Korea"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.5245716,
+          "longitude": 126.8766444
         }
       }
     },
@@ -102818,7 +102818,7 @@
       "position": 5412,
       "item": {
         "@type": "Hospital",
-        "name": "청화여성병원",
+        "name": "청화병원",
         "category": "Hospital",
         "address": {
           "@type": "PostalAddress",
@@ -102827,8 +102827,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.507169,
-          "longitude": 126.9403096
+          "latitude": 37.5071575,
+          "longitude": 126.9403122
         }
       }
     },
@@ -103416,8 +103416,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 37.5760692,
-          "longitude": 126.9852705
+          "latitude": 37.5758192,
+          "longitude": 126.9849944
         }
       }
     },
