@@ -5991,7 +5991,7 @@
       }
     },
     "India": {
-      "count": 3700,
+      "count": 3701,
       "cities": {
         "Bengaluru": [
           {
@@ -20479,6 +20479,11 @@
             "name": "Dr. Maheshwari Hospital",
             "lat": 19.2704915,
             "lon": 72.9653692
+          },
+          {
+            "name": "Dr. Maitreya Jagdish Patil",
+            "lat": 19.0709454,
+            "lon": 72.8336522
           },
           {
             "name": "Dr. Masurkar Hospital",
