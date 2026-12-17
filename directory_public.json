@@ -4494,7 +4494,7 @@
           {
             "name": "Clínica Centenario",
             "lat": 4.6056685,
-            "lon": -74.0833591
+            "lon": -74.0833605
           },
           {
             "name": "Clínica Colombia",
@@ -4608,8 +4608,8 @@
           },
           {
             "name": "Clínica la magdalena",
-            "lat": 4.6272113,
-            "lon": -74.0691748
+            "lat": 4.627197,
+            "lon": -74.069181
           },
           {
             "name": "Consultorios Country",
@@ -4698,8 +4698,8 @@
           },
           {
             "name": "Hospital El Carmen",
-            "lat": 4.5835716,
-            "lon": -74.1319651
+            "lat": 4.5835619,
+            "lon": -74.1319733
           },
           {
             "name": "Hospital El Tunal",
@@ -4894,7 +4894,7 @@
           {
             "name": "Méderi Hospital Universitario Mayor",
             "lat": 4.6233213,
-            "lon": -74.0826458
+            "lon": -74.0826462
           },
           {
             "name": "Nueva Eps",
@@ -4953,8 +4953,8 @@
           },
           {
             "name": "UPA Lourdes",
-            "lat": 4.5893068,
-            "lon": -74.0739448
+            "lat": 4.589292,
+            "lon": -74.0739066
           },
           {
             "name": "UPA Rionegro",
@@ -9851,8 +9851,8 @@
           },
           {
             "name": "Shyamala Hospital",
-            "lat": 12.9714272,
-            "lon": 77.627494
+            "lat": 12.9714243,
+            "lon": 77.6274806
           },
           {
             "name": "Siddanth Hospital",
@@ -24604,7 +24604,7 @@
           },
           {
             "name": "Hospital Kuala Lumpur",
-            "lat": 3.1707992,
+            "lat": 3.170834,
             "lon": 101.7023382
           },
           {
@@ -24629,8 +24629,8 @@
           },
           {
             "name": "Hospital Pakar KPJ Damansara",
-            "lat": 3.1373498,
-            "lon": 101.6278734
+            "lat": 3.1373411,
+            "lon": 101.6278854
           },
           {
             "name": "Hospital Pakar KPJ Damansara 2",
@@ -24714,8 +24714,8 @@
           },
           {
             "name": "KPJ Tawakkal KL Specialist Hospital",
-            "lat": 3.1772724,
-            "lon": 101.6986501
+            "lat": 3.1773236,
+            "lon": 101.6986585
           },
           {
             "name": "Kiara Medical Centre",
@@ -24804,7 +24804,7 @@
           },
           {
             "name": "Pusat Perubatan Universiti Malaya",
-            "lat": 3.1124965,
+            "lat": 3.1125008,
             "lon": 101.6545759
           },
           {
@@ -25095,8 +25095,8 @@
           },
           {
             "name": "Centro Medico Nacional Siglo XXI",
-            "lat": 19.4091808,
-            "lon": -99.1529042
+            "lat": 19.4091815,
+            "lon": -99.1528235
           },
           {
             "name": "Centro Médico ABC",
@@ -25350,13 +25350,13 @@
           },
           {
             "name": "Hospital CAMI",
-            "lat": 19.4239068,
-            "lon": -99.1050215
+            "lat": 19.4240166,
+            "lon": -99.1051123
           },
           {
             "name": "Hospital Cardiologia",
-            "lat": 19.4087707,
-            "lon": -99.1521075
+            "lat": 19.4087696,
+            "lon": -99.1520993
           },
           {
             "name": "Hospital Carso 3",
@@ -25365,8 +25365,8 @@
           },
           {
             "name": "Hospital Central Militar",
-            "lat": 19.4373188,
-            "lon": -99.2161734
+            "lat": 19.4373297,
+            "lon": -99.216189
           },
           {
             "name": "Hospital Central Norte Pemex",
@@ -25615,8 +25615,8 @@
           },
           {
             "name": "Hospital Pediatria",
-            "lat": 19.4079564,
-            "lon": -99.152088
+            "lat": 19.4076298,
+            "lon": -99.1521016
           },
           {
             "name": "Hospital Pediatrico Azcapotzalco",
@@ -25755,13 +25755,13 @@
           },
           {
             "name": "Hospital Star Médica Tlalnepantla",
-            "lat": 19.5372169,
-            "lon": -99.20505
+            "lat": 19.5371979,
+            "lon": -99.2049885
           },
           {
             "name": "Hospital Tehuantepec",
-            "lat": 19.4051065,
-            "lon": -99.1624768
+            "lat": 19.4050112,
+            "lon": -99.1625655
           },
           {
             "name": "Hospital Trinidad",
@@ -25780,8 +25780,8 @@
           },
           {
             "name": "Hospital de Especialidades Isfam",
-            "lat": 19.4316974,
-            "lon": -99.2247512
+            "lat": 19.4316953,
+            "lon": -99.2247544
           },
           {
             "name": "Hospital de Gineco Pediatría 3A",
