@@ -14136,7 +14136,7 @@
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": 4.6056685,
-          "longitude": -74.0833591
+          "longitude": -74.0833605
         }
       }
     },
@@ -14572,8 +14572,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 4.6272113,
-          "longitude": -74.0691748
+          "latitude": 4.627197,
+          "longitude": -74.069181
         }
       }
     },
@@ -14914,8 +14914,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 4.5835716,
-          "longitude": -74.1319651
+          "latitude": 4.5835619,
+          "longitude": -74.1319733
         }
       }
     },
@@ -15656,7 +15656,7 @@
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": 4.6233213,
-          "longitude": -74.0826458
+          "longitude": -74.0826462
         }
       }
     },
@@ -15883,8 +15883,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 4.5893068,
-          "longitude": -74.0739448
+          "latitude": 4.589292,
+          "longitude": -74.0739066
         }
       }
     },
@@ -34408,8 +34408,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 12.9714272,
-          "longitude": 77.627494
+          "latitude": 12.9714243,
+          "longitude": 77.6274806
         }
       }
     },
@@ -90420,7 +90420,7 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1707992,
+          "latitude": 3.170834,
           "longitude": 101.7023382
         }
       }
@@ -90515,8 +90515,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1373498,
-          "longitude": 101.6278734
+          "latitude": 3.1373411,
+          "longitude": 101.6278854
         }
       }
     },
@@ -90838,8 +90838,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1772724,
-          "longitude": 101.6986501
+          "latitude": 3.1773236,
+          "longitude": 101.6986585
         }
       }
     },
@@ -91180,7 +91180,7 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1124965,
+          "latitude": 3.1125008,
           "longitude": 101.6545759
         }
       }
@@ -92244,8 +92244,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4091808,
-          "longitude": -99.1529042
+          "latitude": 19.4091815,
+          "longitude": -99.1528235
         }
       }
     },
@@ -93213,8 +93213,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4239068,
-          "longitude": -99.1050215
+          "latitude": 19.4240166,
+          "longitude": -99.1051123
         }
       }
     },
@@ -93232,8 +93232,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4087707,
-          "longitude": -99.1521075
+          "latitude": 19.4087696,
+          "longitude": -99.1520993
         }
       }
     },
@@ -93270,8 +93270,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4373188,
-          "longitude": -99.2161734
+          "latitude": 19.4373297,
+          "longitude": -99.216189
         }
       }
     },
@@ -94220,8 +94220,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4079564,
-          "longitude": -99.152088
+          "latitude": 19.4076298,
+          "longitude": -99.1521016
         }
       }
     },
@@ -94752,8 +94752,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.5372169,
-          "longitude": -99.20505
+          "latitude": 19.5371979,
+          "longitude": -99.2049885
         }
       }
     },
@@ -94771,8 +94771,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4051065,
-          "longitude": -99.1624768
+          "latitude": 19.4050112,
+          "longitude": -99.1625655
         }
       }
     },
@@ -94847,8 +94847,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.4316974,
-          "longitude": -99.2247512
+          "latitude": 19.4316953,
+          "longitude": -99.2247544
         }
       }
     },
