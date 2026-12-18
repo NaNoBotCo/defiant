@@ -17420,8 +17420,8 @@
           },
           {
             "name": "National Institute of TB and Respiratory Diseases",
-            "lat": 28.529118,
-            "lon": 77.1900425
+            "lat": 28.529648,
+            "lon": 77.1902811
           },
           {
             "name": "Nature Care Hospital",
@@ -19491,6 +19491,11 @@
             "lon": 72.911156
           },
           {
+            "name": "Apollo Spectra Hospitals",
+            "lat": 18.9703842,
+            "lon": 72.8146155
+          },
+          {
             "name": "Arihant Eye Care Centre, Borivali",
             "lat": 19.237523,
             "lon": 72.8559704
@@ -19971,11 +19976,6 @@
             "lon": 72.8210971
           },
           {
-            "name": "CritiCare Asia Hospital, Kurla",
-            "lat": 19.0760113,
-            "lon": 72.8861368
-          },
-          {
             "name": "CritiCare Hospital",
             "lat": 19.1180803,
             "lon": 72.8505516
@@ -19989,6 +19989,11 @@
             "name": "Criticare Superspeciality Hospital",
             "lat": 19.2017129,
             "lon": 72.9652409
+          },
+          {
+            "name": "Crtiti Care Asia Hospital",
+            "lat": 19.0760113,
+            "lon": 72.8861368
           },
           {
             "name": "Crystal Hospitals",
@@ -20514,11 +20519,6 @@
             "name": "Dr. Narkhedes Advance Ent Centre",
             "lat": 19.1870475,
             "lon": 72.97325
-          },
-          {
-            "name": "Dr. Niraj Mahajan Gynecologist and Laparoscopic Surgeon",
-            "lat": 18.9703842,
-            "lon": 72.8146155
           },
           {
             "name": "Dr. Nisars Eye Care Centre",
@@ -21827,8 +21827,8 @@
           },
           {
             "name": "Maher Maternity and Nursing Home, Mumbai",
-            "lat": 19.1704446,
-            "lon": 72.9588558
+            "lat": 19.1703693,
+            "lon": 72.9588425
           },
           {
             "name": "Maheshwari Multispeciality Hospital",
@@ -22402,8 +22402,8 @@
           },
           {
             "name": "Nursing Home",
-            "lat": 19.1108455,
-            "lon": 72.8690442
+            "lat": 19.1108158,
+            "lon": 72.8690282
           },
           {
             "name": "Nutan Mammography and Sonography Centre",
@@ -24211,7 +24211,7 @@
             "lon": 72.9207404
           },
           {
-            "name": "Vimala Dermatological Center",
+            "name": "Vimala Dermatological Centra",
             "lat": 19.1378081,
             "lon": 72.8094838
           },
@@ -24604,7 +24604,7 @@
           },
           {
             "name": "Hospital Kuala Lumpur",
-            "lat": 3.170834,
+            "lat": 3.1707992,
             "lon": 101.7023382
           },
           {
@@ -24629,8 +24629,8 @@
           },
           {
             "name": "Hospital Pakar KPJ Damansara",
-            "lat": 3.1373411,
-            "lon": 101.6278854
+            "lat": 3.1373498,
+            "lon": 101.6278734
           },
           {
             "name": "Hospital Pakar KPJ Damansara 2",
@@ -24714,8 +24714,8 @@
           },
           {
             "name": "KPJ Tawakkal KL Specialist Hospital",
-            "lat": 3.1773236,
-            "lon": 101.6986585
+            "lat": 3.1772724,
+            "lon": 101.6986501
           },
           {
             "name": "Kiara Medical Centre",
@@ -24804,7 +24804,7 @@
           },
           {
             "name": "Pusat Perubatan Universiti Malaya",
-            "lat": 3.1125008,
+            "lat": 3.1124965,
             "lon": 101.6545759
           },
           {
@@ -29828,7 +29828,7 @@
       }
     },
     "Turkey": {
-      "count": 344,
+      "count": 343,
       "cities": {
         "Antalya": [
           {
@@ -30677,11 +30677,6 @@
             "name": "Lema Clinic",
             "lat": 41.0525878,
             "lon": 28.7960453
-          },
-          {
-            "name": "Liv Hospital",
-            "lat": 41.0607957,
-            "lon": 29.0284425
           },
           {
             "name": "Liv Hospital Ulus",
