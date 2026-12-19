@@ -5991,7 +5991,7 @@
       }
     },
     "India": {
-      "count": 3701,
+      "count": 3702,
       "cities": {
         "Bengaluru": [
           {
@@ -7281,8 +7281,8 @@
           },
           {
             "name": "Essential Hospital",
-            "lat": 12.974865,
-            "lon": 77.5096312
+            "lat": 12.9746234,
+            "lon": 77.5095602
           },
           {
             "name": "Eswar Women and Day Care Hospital",
@@ -9681,7 +9681,7 @@
           },
           {
             "name": "Shanthinilaya Hospital",
-            "lat": 13.0207585,
+            "lat": 13.0207368,
             "lon": 77.7016687
           },
           {
@@ -19491,11 +19491,6 @@
             "lon": 72.911156
           },
           {
-            "name": "Apollo Spectra Hospitals",
-            "lat": 18.9703842,
-            "lon": 72.8146155
-          },
-          {
             "name": "Arihant Eye Care Centre, Borivali",
             "lat": 19.237523,
             "lon": 72.8559704
@@ -19976,6 +19971,11 @@
             "lon": 72.8210971
           },
           {
+            "name": "CritiCare Asia Hospital, Kurla",
+            "lat": 19.0760113,
+            "lon": 72.8861368
+          },
+          {
             "name": "CritiCare Hospital",
             "lat": 19.1180803,
             "lon": 72.8505516
@@ -19989,11 +19989,6 @@
             "name": "Criticare Superspeciality Hospital",
             "lat": 19.2017129,
             "lon": 72.9652409
-          },
-          {
-            "name": "Crtiti Care Asia Hospital",
-            "lat": 19.0760113,
-            "lon": 72.8861368
           },
           {
             "name": "Crystal Hospitals",
@@ -20451,6 +20446,11 @@
             "lon": 72.858214
           },
           {
+            "name": "Dr. J. M. Purandare Hospital",
+            "lat": 19.0249764,
+            "lon": 72.8392683
+          },
+          {
             "name": "Dr. Joshi Surgical and Maternity Hospital",
             "lat": 19.1126049,
             "lon": 72.8425607
@@ -20519,6 +20519,11 @@
             "name": "Dr. Narkhedes Advance Ent Centre",
             "lat": 19.1870475,
             "lon": 72.97325
+          },
+          {
+            "name": "Dr. Niraj Mahajan Gynecologist and Laparoscopic Surgeon",
+            "lat": 18.9703842,
+            "lon": 72.8146155
           },
           {
             "name": "Dr. Nisars Eye Care Centre",
@@ -21092,8 +21097,8 @@
           },
           {
             "name": "Hinduja Hospital",
-            "lat": 19.0332293,
-            "lon": 72.838172
+            "lat": 19.0332269,
+            "lon": 72.8385899
           },
           {
             "name": "Hira-Mongi Navneet Hospital",
@@ -21827,8 +21832,8 @@
           },
           {
             "name": "Maher Maternity and Nursing Home, Mumbai",
-            "lat": 19.1703693,
-            "lon": 72.9588425
+            "lat": 19.1704446,
+            "lon": 72.9588558
           },
           {
             "name": "Maheshwari Multispeciality Hospital",
@@ -22402,8 +22407,8 @@
           },
           {
             "name": "Nursing Home",
-            "lat": 19.1108158,
-            "lon": 72.8690282
+            "lat": 19.1108455,
+            "lon": 72.8690442
           },
           {
             "name": "Nutan Mammography and Sonography Centre",
@@ -24211,7 +24216,7 @@
             "lon": 72.9207404
           },
           {
-            "name": "Vimala Dermatological Centra",
+            "name": "Vimala Dermatological Center",
             "lat": 19.1378081,
             "lon": 72.8094838
           },
@@ -25095,8 +25100,8 @@
           },
           {
             "name": "Centro Medico Nacional Siglo XXI",
-            "lat": 19.4091815,
-            "lon": -99.1528235
+            "lat": 19.4091808,
+            "lon": -99.1529042
           },
           {
             "name": "Centro Médico ABC",
@@ -25350,13 +25355,13 @@
           },
           {
             "name": "Hospital CAMI",
-            "lat": 19.4240166,
-            "lon": -99.1051123
+            "lat": 19.4239068,
+            "lon": -99.1050215
           },
           {
             "name": "Hospital Cardiologia",
-            "lat": 19.4087696,
-            "lon": -99.1520993
+            "lat": 19.4087707,
+            "lon": -99.1521075
           },
           {
             "name": "Hospital Carso 3",
@@ -25365,8 +25370,8 @@
           },
           {
             "name": "Hospital Central Militar",
-            "lat": 19.4373297,
-            "lon": -99.216189
+            "lat": 19.4373188,
+            "lon": -99.2161734
           },
           {
             "name": "Hospital Central Norte Pemex",
@@ -25615,8 +25620,8 @@
           },
           {
             "name": "Hospital Pediatria",
-            "lat": 19.4076298,
-            "lon": -99.1521016
+            "lat": 19.4079564,
+            "lon": -99.152088
           },
           {
             "name": "Hospital Pediatrico Azcapotzalco",
@@ -25755,13 +25760,13 @@
           },
           {
             "name": "Hospital Star Médica Tlalnepantla",
-            "lat": 19.5371979,
-            "lon": -99.2049885
+            "lat": 19.5372169,
+            "lon": -99.20505
           },
           {
             "name": "Hospital Tehuantepec",
-            "lat": 19.4050112,
-            "lon": -99.1625655
+            "lat": 19.4051065,
+            "lon": -99.1624768
           },
           {
             "name": "Hospital Trinidad",
@@ -25780,8 +25785,8 @@
           },
           {
             "name": "Hospital de Especialidades Isfam",
-            "lat": 19.4316953,
-            "lon": -99.2247544
+            "lat": 19.4316974,
+            "lon": -99.2247512
           },
           {
             "name": "Hospital de Gineco Pediatría 3A",
