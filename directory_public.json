@@ -4418,8 +4418,8 @@
           },
           {
             "name": "Centro Médico Colsubsidio Calle 63",
-            "lat": 4.6506277,
-            "lon": -74.0721841
+            "lat": 4.6506246,
+            "lon": -74.072188
           },
           {
             "name": "Centro Médico Plan Premium Sanitas",
@@ -24609,7 +24609,7 @@
           },
           {
             "name": "Hospital Kuala Lumpur",
-            "lat": 3.1707992,
+            "lat": 3.170834,
             "lon": 101.7023382
           },
           {
@@ -24634,8 +24634,8 @@
           },
           {
             "name": "Hospital Pakar KPJ Damansara",
-            "lat": 3.1373498,
-            "lon": 101.6278734
+            "lat": 3.1373411,
+            "lon": 101.6278854
           },
           {
             "name": "Hospital Pakar KPJ Damansara 2",
@@ -24719,8 +24719,8 @@
           },
           {
             "name": "KPJ Tawakkal KL Specialist Hospital",
-            "lat": 3.1772724,
-            "lon": 101.6986501
+            "lat": 3.1773153,
+            "lon": 101.6986639
           },
           {
             "name": "Kiara Medical Centre",
@@ -24809,7 +24809,7 @@
           },
           {
             "name": "Pusat Perubatan Universiti Malaya",
-            "lat": 3.1124965,
+            "lat": 3.1125008,
             "lon": 101.6545759
           },
           {
