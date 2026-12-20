@@ -13850,8 +13850,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 4.6506277,
-          "longitude": -74.0721841
+          "latitude": 4.6506246,
+          "longitude": -74.072188
         }
       }
     },
@@ -90439,7 +90439,7 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1707992,
+          "latitude": 3.170834,
           "longitude": 101.7023382
         }
       }
@@ -90534,8 +90534,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1373498,
-          "longitude": 101.6278734
+          "latitude": 3.1373411,
+          "longitude": 101.6278854
         }
       }
     },
@@ -90857,8 +90857,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1772724,
-          "longitude": 101.6986501
+          "latitude": 3.1773153,
+          "longitude": 101.6986639
         }
       }
     },
@@ -91199,7 +91199,7 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 3.1124965,
+          "latitude": 3.1125008,
           "longitude": 101.6545759
         }
       }
