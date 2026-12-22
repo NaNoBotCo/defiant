@@ -385,21 +385,21 @@ That's the whole calendar. Everything else is numbers and playbook — both belo
 ## Today's number
 
 
-> **Chiang Mai air right now:** PM2.5 **22.5 µg/m³** — Good (US AQI 67). Observed 2026-12-22 03:00. Modelled by CAMS via Open-Meteo — a city-scale model, not a street sensor; treat it as the weather report, not a diagnosis.
+> **Chiang Mai air right now:** PM2.5 **39.1 µg/m³** — Starting to affect health (US AQI 96). Observed 2026-12-23 03:00. Modelled by CAMS via Open-Meteo — a city-scale model, not a street sensor; treat it as the weather report, not a diagnosis.
 
 
 
 | Date | PM2.5 (µg/m³) | Band |
 |---|---|---|
-| 2026-12-16 | 20.4 | Good |
 | 2026-12-17 | 17 | Good |
 | 2026-12-18 | 15.4 | Good |
 | 2026-12-19 | 17.7 | Good |
 | 2026-12-20 | 18.5 | Good |
-| 2026-12-21 | 18.4 | Good |
-| 2026-12-22 | 22.5 | Good |
+| 2026-12-21 | 22.7 | Good |
+| 2026-12-22 | 34.1 | Moderate |
+| 2026-12-23 | 31.2 | Moderate |
 
-*The last seven observed days, same model, generated 2026-12-22.*
+*The last seven observed days, same model, generated 2026-12-23.*
 
 
 Two scales float around town: US AQI (the colored 0–500 number) and micrograms of PM2.5 per cubic meter, which is what Thailand's Pollution Control Department bands run on. This page reports **µg/m³ first** because that's what the Thai advisories, school closure decisions, and your purifier's display all speak.
@@ -471,7 +471,7 @@ If it's frightening — chest, breath, head, blood — call **1669** (free, nati
 | **St. Peter Eye Hospital** (โรงพยาบาลตาเซนต์ปีเตอร์) | 053 225 011 | ~2.7 km | Eyes only — cataract and retina work at Chiang Mai prices |
 | **Chiang Mai Neurological Hospital** (โรงพยาบาลประสาทเชียงใหม่) | — | ~2.5 km | Public specialty center for brain and nerve care |
 
-*12 hospitals, curated by residents, coordinates and phones cross-checked against the [Mot Dang](https://motdang.net) map, 2026-12-22. Spot a wrong number? [Report it](/contact/) — fixes land the same week.*
+*12 hospitals, curated by residents, coordinates and phones cross-checked against the [Mot Dang](https://motdang.net) map, 2026-12-23. Spot a wrong number? [Report it](/contact/) — fixes land the same week.*
 
 
 A note on reading it: *private* here (Bangkok, Ram, Lanna, Rajavej, Theppanya, Central Memorial, McCormick) means English at the desk, short queues, card machines, and bills that are real but published. *Public* (Maharaj "Suan Dok", Nakornping) means the deepest specialists in the North at Thai prices, with Thai-first queues that reward patience and a translator — [[=Translators|we know several]].
@@ -498,7 +498,7 @@ A note on reading it: *private* here (Bangkok, Ram, Lanna, Rajavej, Theppanya, C
 Respiratory visits track the smoke calendar. If you're planning care with a breathing component — or timing a surgery with a recovery window — read the [burning season guide](/articles/burning-season/) alongside this one.
 
 
-> **Chiang Mai air right now:** PM2.5 **22.5 µg/m³** — Good (US AQI 67). Observed 2026-12-22 03:00. Modelled by CAMS via Open-Meteo — a city-scale model, not a street sensor; treat it as the weather report, not a diagnosis.
+> **Chiang Mai air right now:** PM2.5 **39.1 µg/m³** — Starting to affect health (US AQI 96). Observed 2026-12-23 03:00. Modelled by CAMS via Open-Meteo — a city-scale model, not a street sensor; treat it as the weather report, not a diagnosis.
 
 
 ## FAQ
@@ -932,7 +932,7 @@ All three, below.
 | **2eyes Studio ต่อขนตา สักคิ้วแม่สาย** | 084 655 2441 | 315 หมู่7 ต.แม่สาย อ.แม่สาย จ.เชียงราย |
 | **2eyes studio สักคิ้ว ต่อขนตาแม่สาย** | 084 655 2441 | ~206.5 km from Tha Phae Gate |
 
-*Counts and rows from [Mot Dang](https://motdang.net)'s curated set, 2026-12-22. The full map is free: [motdang.net](https://motdang.net).*
+*Counts and rows from [Mot Dang](https://motdang.net)'s curated set, 2026-12-23. The full map is free: [motdang.net](https://motdang.net).*
 
 
 ## The menu, decoded
