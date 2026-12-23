@@ -5991,7 +5991,7 @@
       }
     },
     "India": {
-      "count": 3702,
+      "count": 3703,
       "cities": {
         "Bengaluru": [
           {
@@ -15899,6 +15899,11 @@
             "lon": 77.0723439
           },
           {
+            "name": "Dr. Agarwal's Healthcare Limited",
+            "lat": 28.5647216,
+            "lon": 77.2447463
+          },
+          {
             "name": "Dr. Alokik Gupta",
             "lat": 28.4328421,
             "lon": 77.3157383
@@ -17979,6 +17984,11 @@
             "lon": 77.2340237
           },
           {
+            "name": "SGT Hospital & Medical Campus",
+            "lat": 28.4778065,
+            "lon": 76.9032517
+          },
+          {
             "name": "SGT Medical College Hospital & Research Institute",
             "lat": 28.4778041,
             "lon": 76.9034748
@@ -19491,6 +19501,11 @@
             "lon": 72.911156
           },
           {
+            "name": "Apollo Spectra Hospitals",
+            "lat": 18.9703476,
+            "lon": 72.8146181
+          },
+          {
             "name": "Arihant Eye Care Centre, Borivali",
             "lat": 19.237523,
             "lon": 72.8559704
@@ -19557,8 +19572,8 @@
           },
           {
             "name": "Ashirwad Hospital and Polyclinic",
-            "lat": 19.0521558,
-            "lon": 72.9092518
+            "lat": 19.0521469,
+            "lon": 72.9091445
           },
           {
             "name": "Ashirwad Maternity and Nursing Home",
@@ -19822,8 +19837,8 @@
           },
           {
             "name": "Borivali Surgical Hospital LLP",
-            "lat": 19.2371999,
-            "lon": 72.8620019
+            "lat": 19.2372069,
+            "lon": 72.8619335
           },
           {
             "name": "Borivali West",
@@ -19971,11 +19986,6 @@
             "lon": 72.8210971
           },
           {
-            "name": "CritiCare Asia Hospital, Kurla",
-            "lat": 19.0760113,
-            "lon": 72.8861368
-          },
-          {
             "name": "CritiCare Hospital",
             "lat": 19.1180803,
             "lon": 72.8505516
@@ -19989,6 +19999,11 @@
             "name": "Criticare Superspeciality Hospital",
             "lat": 19.2017129,
             "lon": 72.9652409
+          },
+          {
+            "name": "Crtiti Care Asia Hospital",
+            "lat": 19.0760113,
+            "lon": 72.8861368
           },
           {
             "name": "Crystal Hospitals",
@@ -20247,8 +20262,8 @@
           },
           {
             "name": "Dr Gupte Lying-In Surgical Hospital",
-            "lat": 19.0716269,
-            "lon": 72.837659
+            "lat": 19.0716358,
+            "lon": 72.837663
           },
           {
             "name": "Dr Haresh Shah Prabhat Maternity and Surgical Nursing Home",
@@ -20507,8 +20522,8 @@
           },
           {
             "name": "Dr. Muddebihalkar Hospital and Iccu",
-            "lat": 19.186815,
-            "lon": 72.9537385
+            "lat": 19.1869703,
+            "lon": 72.9538925
           },
           {
             "name": "Dr. Nadeem Rais Endocrinologist",
@@ -20519,11 +20534,6 @@
             "name": "Dr. Narkhedes Advance Ent Centre",
             "lat": 19.1870475,
             "lon": 72.97325
-          },
-          {
-            "name": "Dr. Niraj Mahajan Gynecologist and Laparoscopic Surgeon",
-            "lat": 18.9703842,
-            "lon": 72.8146155
           },
           {
             "name": "Dr. Nisars Eye Care Centre",
@@ -20911,14 +20921,9 @@
             "lon": 72.8639666
           },
           {
-            "name": "Gleneagles Hospital Super Speciality and Transplant Center",
+            "name": "Global Hospital Super Speciality and Transplant Center",
             "lat": 18.9994432,
             "lon": 72.8405011
-          },
-          {
-            "name": "Global Hospital Super Speciality and Transplant Center",
-            "lat": 18.9994082,
-            "lon": 72.8404522
           },
           {
             "name": "Godrej Memorial Hospital, Mumbai",
@@ -21097,8 +21102,8 @@
           },
           {
             "name": "Hinduja Hospital",
-            "lat": 19.0332269,
-            "lon": 72.8385899
+            "lat": 19.0332293,
+            "lon": 72.838172
           },
           {
             "name": "Hira-Mongi Navneet Hospital",
@@ -21168,7 +21173,7 @@
           {
             "name": "INHS Asvini Naval Hospital",
             "lat": 18.9002886,
-            "lon": 72.8149856
+            "lon": 72.8149353
           },
           {
             "name": "Icon Hospital and Research Centre",
@@ -21242,8 +21247,8 @@
           },
           {
             "name": "J. J. Hospital",
-            "lat": 18.9638574,
-            "lon": 72.8347891
+            "lat": 18.9638278,
+            "lon": 72.834781
           },
           {
             "name": "J. K. Child Health Care and Nicu",
@@ -21407,8 +21412,8 @@
           },
           {
             "name": "K B H B Charitable Ophthalmic and E.N.T Hospital",
-            "lat": 19.0023454,
-            "lon": 72.840422
+            "lat": 19.0023334,
+            "lon": 72.8404665
           },
           {
             "name": "K B Haji Bachooali Charitable Ophthalmic and E N T H",
@@ -21832,8 +21837,8 @@
           },
           {
             "name": "Maher Maternity and Nursing Home, Mumbai",
-            "lat": 19.1704446,
-            "lon": 72.9588558
+            "lat": 19.1703693,
+            "lon": 72.9588425
           },
           {
             "name": "Maheshwari Multispeciality Hospital",
@@ -21947,8 +21952,8 @@
           },
           {
             "name": "Masina Hospital",
-            "lat": 18.9746274,
-            "lon": 72.8355699
+            "lat": 18.9746049,
+            "lon": 72.8355792
           },
           {
             "name": "Masoom Child Hospital",
@@ -22031,7 +22036,7 @@
             "lon": 72.9134181
           },
           {
-            "name": "Metropol Hospital and Icu",
+            "name": "Metro Hospital and Icu",
             "lat": 19.2358192,
             "lon": 72.9755159
           },
@@ -22407,8 +22412,8 @@
           },
           {
             "name": "Nursing Home",
-            "lat": 19.1108455,
-            "lon": 72.8690442
+            "lat": 19.1108158,
+            "lon": 72.8690282
           },
           {
             "name": "Nutan Mammography and Sonography Centre",
@@ -22532,8 +22537,8 @@
           },
           {
             "name": "Parekh Eye Hospital",
-            "lat": 19.0554536,
-            "lon": 72.8356392
+            "lat": 19.0554466,
+            "lon": 72.8357264
           },
           {
             "name": "Parel Institute Of Orthopaedic Specialities",
@@ -23502,8 +23507,8 @@
           },
           {
             "name": "Shreedhar Hospital",
-            "lat": 19.0196086,
-            "lon": 72.8337321
+            "lat": 19.0196078,
+            "lon": 72.8337315
           },
           {
             "name": "Shreeji Hospital (Kandivli)",
@@ -23607,8 +23612,8 @@
           },
           {
             "name": "Sir H. N. Hospital & Research Centre;Sir H.N Reliance foundation hospital",
-            "lat": 18.9589651,
-            "lon": 72.8201232
+            "lat": 18.9587707,
+            "lon": 72.8200485
           },
           {
             "name": "Sirvi Medical",
@@ -23917,8 +23922,8 @@
           },
           {
             "name": "Tata Memorial Cancer Hospital",
-            "lat": 19.0056725,
-            "lon": 72.8430551
+            "lat": 19.0056387,
+            "lon": 72.8430619
           },
           {
             "name": "Tata Memorial Hospital",
@@ -24142,8 +24147,8 @@
           },
           {
             "name": "Varad Medical Centre",
-            "lat": 19.0146877,
-            "lon": 72.8274786
+            "lat": 19.0146725,
+            "lon": 72.8275685
           },
           {
             "name": "Vardann Multi Speciality Hospital",
@@ -24216,14 +24221,14 @@
             "lon": 72.9207404
           },
           {
-            "name": "Vimala Dermatological Center",
+            "name": "Vimala Dermatological Centra",
             "lat": 19.1378081,
             "lon": 72.8094838
           },
           {
             "name": "Vinayak Maternity and General Hospital",
-            "lat": 19.1946888,
-            "lon": 72.8332024
+            "lat": 19.1946863,
+            "lon": 72.8334036
           },
           {
             "name": "Vinod Sharma Memorial Medical Centre",
