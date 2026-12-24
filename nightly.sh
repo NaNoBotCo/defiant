@@ -24,9 +24,7 @@ git add -A >> "$LOG" 2>&1
 if git diff --cached --quiet; then
   echo "  no changes" >> "$LOG"
 else
-  git commit -q -m "Nightly refresh $(date '+%Y-%m-%d')
-
-Co-Authored-By: Claude Fable 5 <noreply@anthropic.com>" >> "$LOG" 2>&1
+  git commit -q -m "Nightly refresh $(date '+%Y-%m-%d')" >> "$LOG" 2>&1
   echo "  committed ✓" >> "$LOG"
 fi
 
