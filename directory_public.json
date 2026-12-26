@@ -664,7 +664,7 @@
     },
     "pharmacy": {
       "label": "Pharmacies",
-      "count": 617,
+      "count": 619,
       "items": [
         {
           "name": "1988 Pharmacy",
@@ -3445,6 +3445,12 @@
           "lon": 98.9573892
         },
         {
+          "name": "ร้านขายยาบ้านยาแฮปปี้",
+          "name_en": "Happy drug store",
+          "lat": 18.5637894,
+          "lon": 99.0363286
+        },
+        {
           "name": "ร้านขายยาสมบูรณ์",
           "name_en": "",
           "lat": 17.5364858,
@@ -4097,6 +4103,12 @@
           "name_en": "J P Pharma",
           "lat": 16.4376767,
           "lon": 102.8305321
+        },
+        {
+          "name": "เจริญพรเภสัช",
+          "name_en": "",
+          "lat": 18.5761015,
+          "lon": 99.004305
         },
         {
           "name": "เจียรจินดาเภสัช",
@@ -5991,7 +6003,7 @@
       }
     },
     "India": {
-      "count": 3704,
+      "count": 3705,
       "cities": {
         "Bengaluru": [
           {
@@ -10232,7 +10244,7 @@
           {
             "name": "St. Theresa's Hospital",
             "lat": 13.0067504,
-            "lon": 77.5529389
+            "lon": 77.5529183
           },
           {
             "name": "St.John's Medical College Hospital",
@@ -12325,6 +12337,11 @@
             "name": "HEALTH",
             "lat": 13.0135999,
             "lon": 80.2395364
+          },
+          {
+            "name": "HVF Hospital",
+            "lat": 13.1328381,
+            "lon": 80.1040292
           },
           {
             "name": "Hale and Healthy Hospitals",
@@ -19131,11 +19148,6 @@
             "lon": 72.870278
           },
           {
-            "name": "AL Kaleskar Hospital",
-            "lat": 19.136067,
-            "lon": 72.8122383
-          },
-          {
             "name": "AMAN",
             "lat": 19.0524549,
             "lon": 72.9185421
@@ -24381,6 +24393,11 @@
             "lon": 72.9071443
           },
           {
+            "name": "anjuman_i_islam school",
+            "lat": 19.136067,
+            "lon": 72.8122383
+          },
+          {
             "name": "arayan hospital",
             "lat": 19.0636096,
             "lon": 72.8819271
@@ -26844,7 +26861,7 @@
           {
             "name": "고려대학교구로병원",
             "lat": 37.4922312,
-            "lon": 126.8848966
+            "lon": 126.8849125
           },
           {
             "name": "곽이비인후과",
@@ -27428,8 +27445,8 @@
           },
           {
             "name": "서울특별시 보라매병원",
-            "lat": 37.4938905,
-            "lon": 126.9244513
+            "lat": 37.4938303,
+            "lon": 126.9244134
           },
           {
             "name": "서울특별시 북부병원",
@@ -30571,7 +30588,7 @@
           {
             "name": "Haydarpaşa Numune Eğitim ve Araştırma Hastanesi",
             "lat": 41.004774,
-            "lon": 29.0229597
+            "lon": 29.0229795
           },
           {
             "name": "Haydarpaşa Numune Eğitim ve Araştırma Hastanesi Tıbbiye Binası",
